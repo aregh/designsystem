@@ -125,15 +125,16 @@ Avgjort av Are 22.12.2026. Gjeld `.tema-kvit`. Klassane ligg i `tokens/klistreme
 7. **Bokstavane er Are sine eigne eller Work Sans.** Inga anna handskrift.
 8. **Fotoet er ekte og skarpt.**
 
-| Flate | Klistremerke |
-|---|---|
-| Tilbod og rapport | 0 |
-| Undersider på nettstaden | 0 |
-| Framside, lysark og karusell | 1 |
-| Kurs og arrangement | opptil 3 |
+| Flate | Klistremerke | Kven |
+|---|---|---|
+| Framside | 1 | Are 22.12.2026 |
+| Lysark og karusell | 1 | framlegg |
+| Kurs og arrangement | opptil 3 | framlegg |
+| Tilbod og rapport | 0 | framlegg |
+| Undersider på nettstaden | 0 | framlegg |
 
-Måla (grader, innrykk, storleik), nullen for undersider og lys gul som flate nummer to er
-framlegg frå Claude og kan justerast.
+**Framlegg frå Claude, som kan justerast:** tala som er merkte i tabellen, måla (5–8 grader,
+innrykk, 16px og 80px, fast spiss på 1,6em) og kvitt med lys gul som flate nummer to.
 
 ## 5. Handlingshierarki
 
