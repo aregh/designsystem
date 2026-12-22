@@ -115,6 +115,7 @@ Avgjort av Are 22.12.2026. Gjeld `.tema-kvit`. Klassane ligg i `tokens/klistreme
 1. **Tittelen på eit foto står på to kvite striper** (`.kk-striper`): rette, svart tekst i vekt
    800, den andre rykt inn. Dei dekkjer aldri ansikt, hender eller det Are viser fram. Har
    fotoet ikkje ledig plass, bit første linja i nedre venstre hjørne, og resten står under.
+   Ein lang tittel på lysark står kvit rett på Urke-biletet i staden (§8).
 2. **Høgst eitt klistremerke per flate** (`.kk-merke`). Unntaka står i tabellen under.
 3. **Klistremerket ligg på foto**, 5–8 grader på skrå. På rein flate står formene rett.
 4. **Forma betyr det ho betyr i Kjernemodellen** (§2). Berre den blå sirkelen er fri, til
@@ -188,7 +189,7 @@ Lenker er alltid svarte med underline — også i footer. Hover: tjukkare underl
   den sliden.
 - Bilete-malar: heildekkande foto med tittel på to kvite striper, delt flate (foto/tekst),
   tredelt bilderad. Alle bilete er utbyttbare — dra eit nytt foto rett inn i plassen.
-- **Første slide i alle presentasjonar har Urke-biletet** (`assets/urke-fra-saksa.jpg`, Hjørundfjorden sett frå Saksa): heildekkande, med tittelen på to kvite striper og avsendar og dato i kvitt under (`slides/tittel-bilete.html`, `slides/tale-tittel.html`, `.slide.forside` i `slides/rapport.css`). To korte linjer, 20–24 teikn kvar.
+- **Første slide i alle presentasjonar har Urke-biletet** (`assets/urke-fra-saksa.jpg`, Hjørundfjorden sett frå Saksa): heildekkande, med tittelen på to kvite striper og avsendar og dato i kvitt under (`slides/tittel-bilete.html`, `slides/tale-tittel.html`, `.slide.forside` i `slides/rapport.css`). To korte linjer, 20–24 teikn kvar. Er tittelen lengre, står han kvit rett på biletet, slik Are har gjort det før (1.12.2026): `slides/tale-tittel-lang.html`.
 - Malar: `slides/tittel.html`, `tittel-bilete.html`, `seksjon.html`, `punktliste.html`,
   `nokkeltall.html`, `bio.html`, `utfordring.html`, `venn.html`,
   `bilete-heildekkande.html`, `bilete-delt.html`, `bilete-tredelt.html`.
@@ -223,6 +224,7 @@ forklarer ikkje: éin tanke per slide, 20–30 slidar til 15 minutt. Felles stil
 | Slidetype | Fil | Flate |
 |---|---|---|
 | Tittel | `slides/tale-tittel.html` | Urke-biletet heildekkande, tittel på to kvite striper |
+| Lang tittel (over om lag 40 teikn) | `slides/tale-tittel-lang.html` | Urke-biletet heildekkande, kvit tittel rett på biletet |
 | Om meg | `slides/tale-om-meg.html` | Kvit |
 | Opningsspørsmål | `slides/tale-opning.html` | Skjermbilete med boble |
 | Bodskap, overgang, «#1 …», spørsmål | `slides/tale-bodskap.html` | Lys grøn (`--bakgrunn-groenn-lys` `#E7FADA`) |
@@ -232,15 +234,16 @@ forklarer ikkje: éin tanke per slide, 20–30 slidar til 15 minutt. Felles stil
 | Kjernemodellen | `slides/tale-kjernemodellen.html` | Kvit, modellfargane berre i figurane |
 | Avslutning | `slides/tale-avslutning.html` | Blå |
 
-Storleikar på 1280×720: tittel 85px, bodskap og sitat 64px, slidetittel 45px, liste 36px
-med linjehøgd 1,8, boble 274px med tekst 25px.
+Storleikar på 1280×720: tittel 85px på striper og 103px rett på biletet, bodskap og sitat
+64px, slidetittel 45px, liste 36px med linjehøgd 1,8, boble 274px med tekst 25px.
 
 **Unntak frå resten av systemet** (berre i talarpresentasjonen):
 - **Fire flater i same presentasjon**, men kvar slide har éi flate, pluss bobla. Maks to
   flatefargar per slide gjeld framleis.
 - **Runde bobler** på skjermbilete. Same unntak som sirkel-badgen: blå fyll, tynn lys grøn
   kant, tekst 25px vekt 400, midtstilt.
-- **Avsendar og dato i kvitt direkte på Urke-biletet** på tittelsliden. Tittelen står på striper.
+- **Kvit tekst direkte på Urke-biletet** på tittelsliden: avsendar og dato, og tittelen når
+  han er for lang til to striper.
 - **Lys grøn `#E7FADA`** er ein eigen presentasjonsflate, ikkje ein kjernemodell-farge.
 
 Resten gjeld som før: radius 0 utanom boblene, ingen skuggar, gradientar eller animasjon,
