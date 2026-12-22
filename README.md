@@ -39,7 +39,7 @@ Fargane skal **berre brukast der fargekodinga passar** — ikkje bruk t.d. grøn
 samanhengar der ein snakkar om forretningsmål.
 
 ## INNHALDS-FUNDAMENT (Content fundamentals)
-- **Språk:** nynorsk på kjernekaren/kjernemodellen.no ("Eg", "frå", "tenester", "kvart århundre",
+- **Språk:** nynorsk på kjernekaren/kjernemodellen.no ("Eg", "frå", "tenester", "tretti år",
   "Vi snakkast!"), bokmål i sjølve modell-elementa ("Hvem lager vi løsningen for?"),
   engelsk på thecoremodel.com.
 - **Stemme:** første person eintal — Are sjølv snakkar ("Eg har jobba med…", "Ring meg på…").
@@ -52,15 +52,19 @@ samanhengar der ein snakkar om forretningsmål.
 - **Casing:** setnings-casing overalt; versalar berre i eyebrow-etikettar
   ("DIGITALT KURS 18. SEPTEMBER", "OSLO, 12.–13. mars 2026") og av og til eitt ord i tittel
   ("MASTERCLASS").
-- **Truverde gjennom konkretisering:** tal ("over 1000 testpersonar", "25 års erfaring"),
+- **Truverde gjennom konkretisering:** tal ("over 1000 testpersonar", "30 års erfaring"),
   namngjevne sitat med tittel og firma, stjernerangeringar.
 - **Ingen marketing-floskler**; punktlister med konkrete utbytte ("Dette får du:").
 
 ## VISUELLE FUNDAMENT
+- **Klistremerkene (Are 22.12.2026):** ny kjernekaren.no, tilbod og lysark har eit ekte foto, tittelen
+  på to kvite striper, høgst eitt klistremerke per flate og lilla vimpel som knapp (`.tema-kvit`).
+  Reglane står i `design.md` §4 og §5. Sjå `guidelines/klistremerke.html`.
 - **Flatt og skarpt:** ingen skuggar, ingen gradientar, ingen runde hjørne (unntak: sirklar).
   Reint flate pastellflater med svart tekst.
 - **Sideflater (flatetema):** éin flatefarge per nettstad, resten av systemet er identisk.
-  kjernekaren.no = grønn #BCF17D (`.tema-groenn`, hentetekst grøn på foto / gul direkte på flata), thecoremodel.com = gul #FFE484
+  Ny kjernekaren.no, tilbod og lysark = kvit #FFFFFF (`.tema-kvit`), dagens kjernekaren.no = grønn #BCF17D
+  (`.tema-groenn`, hentetekst grøn på foto / gul direkte på flata), thecoremodel.com = gul #FFE484
   (`.tema-gul`), kontekstarkitektur.no = blå #AEEBFB (`.tema-blaa`), bok-sider = rosa
   #FEC4B2 (`.tema-rosa`). Lys gul #FEF2AE (`.tema-gul-lys`) er framleis gyldig for
   innhaldstunge sider. Maks to flatefargar per side. Badgen har aldri same farge som
@@ -76,21 +80,22 @@ samanhengar der ein snakkar om forretningsmål.
   `--vekt-feit` er forelda alias for `--vekt-ekstrafeit` - bruk ikkje i ny kode.
   **h3 har same storleik som brødtekst** — skilnaden er vekta, ikkje storleiken.
 - **Lenker:** alltid svarte med underline — også i footer og brødtekst. Hover: tjukkare underline.
-- **Handlingshierarki (tre nivå, éin knapp):** Nivå 1 hovudhandling = laks-knapp #FD9F78
-  med svart tekst, skarpe hjørne, maks éin per sideseksjon. Nivå 2 seksjons-/korthandling
+- **Handlingshierarki (tre nivå, éin knapp):** Nivå 1 hovudhandling = lilla vimpel #E6B0F9 i
+  `.tema-kvit`, laks-knapp #FD9F78 med skarpe hjørne i dei andre temaa. Svart tekst, maks éin per sideseksjon. Nivå 2 seksjons-/korthandling
   = svart understreka tekstlenke i vekt 800 (kurskort, oversikter, eksterne kjøpslenker).
   Nivå 3 = svart understreka inline-lenke i vekt 400. Ingen sekundær- eller ghost-knapp,
-  ingen ikon i knappar. På rosa flate er knappen svart med kvit tekst (laks på laks
+  ingen ikon eller pilteikn i knappar. På rosa flate er knappen svart med kvit tekst (laks på laks
   funkar ikkje). Sjå `guidelines/knapphierarki.html`.
 - **Sirkel-badge:** blå sirkel med feit svart tekst, brukt til dato/USP
-  ("Bli sertifisert fasilitator", "OSLO 19.–20. juni"). Signaturelement på SoMe-oppslag.
+  ("Bli sertifisert fasilitator", "OSLO 19.–20. juni"). Signaturelement på SoMe-oppslag. Badgen står rett på
+  ei flate. På skrå på eit foto er sirkelen eit klistremerke.
 - **Layout:** smal tekstkolonne (`--breidd-tekst` 620px), tosplitta seksjonar (tekst venstre, bilete/sitat høgre),
   store luftrom mellom seksjonar, tynne svarte horisontale delelinjer.
 - **Aksordion:** rader med tittel + chevron/pluss, skilde med tynne strekar.
 - **Sitat:** store " -glyfar i svart, feit sitattekst, namn + tittel under; eller kursivt
   sitat i smal høgrekolonne.
 - **Foto:** varme, uformelle foto av Are (kursleiar-situasjonar, portrett). Firkanta,
-  aldri runda. På heltebilete: grøn tekstboks (hentetekst) lagt oppå.
+  aldri runda. På heltebilete: tittel på to kvite striper (`.tema-kvit`), eller hentetekst-boks i dei andre temaa.
 - **Animasjon:** ingen — statiske sider.
 - **Tredjeparts-embeds** (Spotify, YouTube, skjema) kan ikkje stylast og er eit godkjent
   unntak: dei behaldar eigne fargar og runde hjørne. Bygg aldri falske kopiar i brandfargar.
@@ -119,9 +124,9 @@ og kursiv 400 er med. Ingen kall til Google Fonts, så sidene lastar raskare og 
 - `tokens.json` — alle tokens (fargar per flatetema, typografi, rom, radius); `tokens.css` blir generert frå han
 - `components/bundle.js` og `components/bundle.css` — komponentane og grunnreglane deira
 - `styles.css` — importerer `tokens/` for slides, malar og UI-kit (lenk denne éi fila der)
-- `tokens/` — colors.css, typography.css, spacing.css, fonts.css, flater.css, responsiv.css
+- `tokens/` — colors.css, typography.css, spacing.css, fonts.css, flater.css, klistremerke.css, responsiv.css
 - `fonts/` — sjølvhosta Work Sans (woff2) og lisensen
-- `guidelines/` — spesimen-kort (farger, typografi, former, spacing, responsiv, sidemalar)
+- `guidelines/` — spesimen-kort (farger, typografi, former, striper og klistremerke, spacing, responsiv, sidemalar)
 - `components/<Komponent>/` — README, typar og førehandsvising for Button, TextLink, CircleBadge,
   StarRating, Accordion, Quote, TestimonialCard, TextField, NewsletterForm, KursKort, BloggKort,
   Paginering, Innhaldsliste, SiteHeader, SiteFooter
@@ -144,7 +149,7 @@ og kursiv 400 er med. Ingen kall til Google Fonts, så sidene lastar raskare og 
 - `templates/presentasjon/` — startpunkt: 16:9-presentasjon (7 slide-typar)
 - `templates/rapport/` — startpunkt: lang rapport (`rapport.html`) og HTML-presentasjon (`presentasjon.html`) med drilldown frå slide til seksjon i rapporten
 - `slides/` — enkeltslidar 1280×720; rapportslidane (funn, sitat, metode, tilrådingar, les heile rapporten, neste steg) deler `slides/rapport.css` og les berre token-variablar
-- `templates/tale/` — startpunkt: talarpresentasjon i Are sin eigen stil (gul tittel med Urke, kvite innhaldsslidar, lys grøne bodskapsslidar, skjermbilete med rund blå boble, blå avslutning). Slidetypane `slides/tale-*.html` deler `slides/tale.css`. Sjå design.md §8
+- `templates/tale/` — startpunkt: talarpresentasjon i Are sin eigen stil (Urke-bilete med tittel på to kvite striper, kvite innhaldsslidar, lys grøne bodskapsslidar, skjermbilete med rund blå boble, blå avslutning). Slidetypane `slides/tale-*.html` deler `slides/tale.css`. Sjå design.md §8
 - `ui_kits/kontekstarkitektur/` — kontekstarkitektur.no (blå flate): heim, metoden, kurs
 - `*.dc.html` (rot) — arbeidsfiler frå kjelderepoet: flatetema-utforsking, rekonstruksjonar av
   dagens nettstader, hentetekst-alternativ, slidevariantar. Referanse, ikkje systemfiler.
@@ -159,7 +164,7 @@ og kursiv 400 er med. Ingen kall til Google Fonts, så sidene lastar raskare og 
 - `--tekst-h3` peikar på `--tekst-broedtekst`; kontrasten kjem frå vekt 800.
 - `--farge-graa` flytta ut av kjernemodell-paletten til eigen "ikkje brandfargar"-seksjon,
   fordi grå ikkje har fargekoding og ikkje skal lesast som eit modell-element.
-- `:focus-visible` er definert i `tokens/responsiv.css` (blå outline) — eit flatt, svart
+- `:focus-visible` er definert i `tokens/responsiv.css` (outline i `--fokusring`) — eit flatt, svart
   brand treng eksplisitt fokusmarkering.
 
 ## Medvitne tillegg

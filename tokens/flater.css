@@ -8,8 +8,9 @@
    nøytral bakgrunn.
 
    Regel for kombinasjonar:
-   - Knappen er alltid laks #FD9F78 med svart tekst — unntatt når flata
-     sjølv er laks/rosa, då er knappen svart med kvit tekst.
+   - Knappen er lilla vimpel #E6B0F9 med svart tekst i .tema-kvit, og laks
+     #FD9F78 med svart tekst i dei andre temaa. På laks/rosa flate er han
+     alltid svart med kvit tekst.
    - Sirkel-badgen skal ALDRI ha same farge som flata.
    - Hentetekst-boksen på FOTO kan godt ha same farge som flata — den ligg
      oppå biletet og har kontrast der. Ligg boksen derimot direkte på
@@ -17,7 +18,21 @@
    - Maks to flatefargar per side (flata + eventuell hentetekst/badge).
 */
 
-/* kjernekaren.no */
+/* kjernekaren.no i ny profil, tilbod og lysark (Klistremerkene, Are 22.12.2026).
+   Formene og fokus på knappen ligg i klistremerke.css. */
+.tema-kvit {
+  --flate-side: #FFFFFF;
+  --badge-flate: #AEEBFB;       /* blå */
+  --hentetekst-flate: #FFFFFF;       /* tittelen står på kvite striper oppå foto */
+  --hentetekst-paa-flate: #FFE484;   /* gul — éin boks per side, og han er kjernen */
+  --knapp-flate: #E6B0F9;       /* lilla er «Vegar vidare», laks er «Vegar inn» */
+  --knapp-tekst: #000000;
+  --knapp-form: var(--form-vimpel);
+  --knapp-luft: 0.9em 2.5em 0.9em 2.7em;   /* plass til spissen og innhakket */
+  --fokusring: #000000;         /* den blå ringen har berre 1,3:1 mot kvitt */
+}
+
+/* kjernekaren.no slik han er publisert no. Blir bytt ut med .tema-kvit */
 .tema-groenn {
   --flate-side: #BCF17D;
   --badge-flate: #AEEBFB;       /* blå */

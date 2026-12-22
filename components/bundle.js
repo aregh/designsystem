@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"KjernekarenDesignsystem_8e6518","components":[{"name":"AccordionItem","sourcePath":"components/core/Accordion.jsx"},{"name":"Accordion","sourcePath":"components/core/Accordion.jsx"},{"name":"BloggKort","sourcePath":"components/core/BloggKort.jsx"},{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"CircleBadge","sourcePath":"components/core/CircleBadge.jsx"},{"name":"Innhaldsliste","sourcePath":"components/core/Innhaldsliste.jsx"},{"name":"KursKort","sourcePath":"components/core/KursKort.jsx"},{"name":"NewsletterForm","sourcePath":"components/core/NewsletterForm.jsx"},{"name":"Paginering","sourcePath":"components/core/Paginering.jsx"},{"name":"Quote","sourcePath":"components/core/Quote.jsx"},{"name":"StarRating","sourcePath":"components/core/StarRating.jsx"},{"name":"TestimonialCard","sourcePath":"components/core/TestimonialCard.jsx"},{"name":"TextField","sourcePath":"components/core/TextField.jsx"},{"name":"TextLink","sourcePath":"components/core/TextLink.jsx"},{"name":"SiteFooter","sourcePath":"components/navigation/SiteFooter.jsx"},{"name":"SiteHeader","sourcePath":"components/navigation/SiteHeader.jsx"}],"sourceHashes":{"components/core/Accordion.jsx":"ccd3578f049d","components/core/BloggKort.jsx":"a4993ee295ef","components/core/Button.jsx":"74001b6fdd4d","components/core/CircleBadge.jsx":"306ef1d95739","components/core/Innhaldsliste.jsx":"1f4bd1c3b616","components/core/KursKort.jsx":"e5156e300152","components/core/NewsletterForm.jsx":"68d0ecb9288b","components/core/Paginering.jsx":"72c65140526a","components/core/Quote.jsx":"d6271bfb5524","components/core/StarRating.jsx":"860645135bdb","components/core/TestimonialCard.jsx":"a7536ad16086","components/core/TextField.jsx":"35f5c01174a5","components/core/TextLink.jsx":"ea25f9e81a84","components/navigation/SiteFooter.jsx":"ac14ae3f62eb","components/navigation/SiteHeader.jsx":"c8e5413eb322","ui_kits/kontekstarkitektur/Skjermar.jsx":"a2fb334e9f99"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"KjernekarenDesignsystem_8e6518","components":[{"name":"AccordionItem","sourcePath":"components/core/Accordion.jsx"},{"name":"Accordion","sourcePath":"components/core/Accordion.jsx"},{"name":"BloggKort","sourcePath":"components/core/BloggKort.jsx"},{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"CircleBadge","sourcePath":"components/core/CircleBadge.jsx"},{"name":"Innhaldsliste","sourcePath":"components/core/Innhaldsliste.jsx"},{"name":"KursKort","sourcePath":"components/core/KursKort.jsx"},{"name":"NewsletterForm","sourcePath":"components/core/NewsletterForm.jsx"},{"name":"Paginering","sourcePath":"components/core/Paginering.jsx"},{"name":"Quote","sourcePath":"components/core/Quote.jsx"},{"name":"StarRating","sourcePath":"components/core/StarRating.jsx"},{"name":"TestimonialCard","sourcePath":"components/core/TestimonialCard.jsx"},{"name":"TextField","sourcePath":"components/core/TextField.jsx"},{"name":"TextLink","sourcePath":"components/core/TextLink.jsx"},{"name":"SiteFooter","sourcePath":"components/navigation/SiteFooter.jsx"},{"name":"SiteHeader","sourcePath":"components/navigation/SiteHeader.jsx"}],"sourceHashes":{"components/core/Accordion.jsx":"ccd3578f049d","components/core/BloggKort.jsx":"a4993ee295ef","components/core/Button.jsx":"5c66faf25866","components/core/CircleBadge.jsx":"306ef1d95739","components/core/Innhaldsliste.jsx":"1f4bd1c3b616","components/core/KursKort.jsx":"e5156e300152","components/core/NewsletterForm.jsx":"68d0ecb9288b","components/core/Paginering.jsx":"72c65140526a","components/core/Quote.jsx":"d6271bfb5524","components/core/StarRating.jsx":"860645135bdb","components/core/TestimonialCard.jsx":"a7536ad16086","components/core/TextField.jsx":"35f5c01174a5","components/core/TextLink.jsx":"ea25f9e81a84","components/navigation/SiteFooter.jsx":"ac14ae3f62eb","components/navigation/SiteHeader.jsx":"c8e5413eb322","ui_kits/kontekstarkitektur/Skjermar.jsx":"a2fb334e9f99"},"inlinedExternals":[],"unexposedExports":[]} */
 
 (() => {
 
@@ -148,6 +148,7 @@ function Button({
 }) {
   const Tag = href ? 'a' : 'button';
   return /*#__PURE__*/React.createElement(Tag, {
+    className: "kk-btn",
     href: href,
     onClick: onClick,
     style: {
@@ -162,7 +163,8 @@ function Button({
       textDecoration: 'none',
       border: 'none',
       borderRadius: 'var(--radius-null)',
-      padding: '12px 24px',
+      padding: 'var(--knapp-luft, 12px 24px)',
+      clipPath: 'var(--knapp-form, none)',
       cursor: 'pointer',
       lineHeight: 1.3,
       ...style

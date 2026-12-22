@@ -11,7 +11,7 @@ Startpunkt for ein presentasjon Are held sjølv og snakkar fritt til. Slidane gi
 
 | Type | Fil | Flate |
 |---|---|---|
-| Tittel | `tale-tittel.html` | Urke-biletet heildekkande på gul, kvit tittel |
+| Tittel | `tale-tittel.html` | Urke-biletet heildekkande, tittel på to kvite striper |
 | Om meg | `tale-om-meg.html` | Kvit, fem linjer og foto til høgre |
 | Opningsspørsmål | `tale-opning.html` | Skjermbilete med boble som spør salen |
 | Bodskap | `tale-bodskap.html` | Lys grøn, éi setning midtstilt. Òg overgangar, «#1 …» og «Spørsmål» |

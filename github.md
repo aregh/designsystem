@@ -9,6 +9,16 @@ Kjelde-URL: https://github.com/aregh/designsystem
 - aregh/thecoremodel-com — ikkje gjennomgått
 - aregh/kontekstarkitektur-no — ikkje gjennomgått
 
+## Endra i repoet, ikkje i artefakten enno
+date: 2026-12-22
+
+«Klistremerkene» (Are 22.12.2026) er skrivne inn her først. Til artefakten er oppdatert, er repoet
+sanninga for desse filene, og ein synk frå artefakten skal ikkje skrive over dei:
+- `tokens/klistremerke.css` (ny), `tokens/flater.css`, `tokens/colors.css`, `tokens/responsiv.css`, `styles.css`, `tokens.json` og generert `tokens.css`
+- `components/core/Button.jsx`, `components/Button/`, `components/index.d.ts`, `components/bundle.css` og `components/bundle.js` (berre Button er endra, og det er gjort for hand)
+- `design.md`, `README.md`, `AKTIVERING.md` og fem kort i `guidelines/` (`klistremerke.html` er nytt)
+- `slides/`: rapport.css, tale.css, tale-tittel, tittel-bilete, bilete-heildekkande. `templates/`: rapport, tale, presentasjon
+
 ## Last sync
 date: 2026-10-15T11:30:00Z
 

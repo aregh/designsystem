@@ -22,12 +22,14 @@
     "tokens/colors.css",
     "tokens/flater.css",
     "tokens/fonts.css",
+    "tokens/klistremerke.css",
     "tokens/responsiv.css",
     "tokens/spacing.css",
     "tokens/typography.css"
   ],
   "surfaceThemes": {
     "kjernekaren.no": "#BCF17D",
+    "kjernekaren.no (ny), tilbod og lysark": "#FFFFFF",
     "thecoremodel.com": "#FFE484",
     "kontekstarkitektur.no": "#AEEBFB",
     "bok": "#FEC4B2"
@@ -63,6 +65,7 @@
     "guidelines/farger-noeytral.html",
     "guidelines/flate-tema.html",
     "guidelines/flater.html",
+    "guidelines/klistremerke.html",
     "guidelines/knapphierarki.html",
     "guidelines/responsiv.html",
     "guidelines/sidemalar.html",
@@ -73,5 +76,5 @@
   ],
   "templates": ["ui_kits/kjernemodellen", "ui_kits/thecoremodel", "slides"],
   "assets": "assets/",
-  "rules": ["radius 0", "ingen skugge", "ingen animasjon", "ingen emoji", "maks to flatefargar per side", "éin nivå-1-handling per seksjon"]
+  "rules": ["radius 0", "ingen skugge", "ingen animasjon", "ingen emoji", "maks to flatefargar per side", "éin nivå-1-handling per seksjon", "tema kvit: tittel på foto står på to kvite striper", "tema kvit: høgst eitt klistremerke per flate", "tema kvit: nivå 1-knappen er ein lilla vimpel"]
 }

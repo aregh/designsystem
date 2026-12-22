@@ -1,0 +1,66 @@
+<!-- @dsCard group="Merkevare" viewport="960x770" name="Striper og klistremerke" subtitle="Tittel på to kvite striper, eitt klistremerke per flate" -->
+<!DOCTYPE html><html lang="nn"><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+body{margin:0;padding:24px;background:#fff;font-family:'Work Sans',sans-serif;color:#000}
+h2{font-size:19px;font-weight:800;margin:0 0 16px}
+.doeme{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+.foto{position:relative}
+.foto img{width:100%;height:100%;object-fit:cover;display:block}
+.pc{flex:1 1 560px;min-width:0;container-type:inline-size}
+.pc .foto{aspect-ratio:16/9}
+.pc .kk-striper{position:absolute;left:6.5%;top:22%;font-size:4.6cqw}
+.pc .kk-merke{--merke:max(80px,15.5cqw);position:absolute;right:4%;top:7%}
+.mobil{flex:0 0 260px}
+.mobil .foto{height:235px}
+.mobil .foto img{object-position:80% 50%}
+.mobil .kk-striper{position:relative;margin-top:-20px;font-size:26px}
+.mobil .kk-striper>span{padding:.2em .5em 0 16px}
+.mobil .kk-striper>span+span{margin-left:0;padding-top:0}
+.mobil .kk-merke{--merke:84px;position:absolute;right:10px;top:12px}
+.mobil .inn{padding:16px 16px 0;font-size:16px;line-height:1.4;margin:0 0 16px}
+.mobil .kk-btn{display:inline-block;margin-left:16px;background:var(--knapp-flate);color:var(--knapp-tekst);clip-path:var(--knapp-form);padding:var(--knapp-luft);font-size:16px;font-weight:800;line-height:1.2;text-decoration:none}
+.txt{font-size:14px;line-height:1.6;margin:0;padding-left:18px}
+.txt li{margin-bottom:6px}
+.under{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:32px;margin-top:28px}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.4}
+th,td{text-align:left;padding:9px 0;border-top:1px solid #000;vertical-align:top}
+tr:last-child td{border-bottom:1px solid #000}
+th{font-weight:800}
+td+td,th+th{text-align:right;font-weight:800}
+code{font-family:ui-monospace,monospace;font-size:12px}
+</style></head><body class="tema-kvit">
+<h2>Striper og klistremerke</h2>
+<div class="doeme">
+  <div class="pc"><div class="foto">
+    <img src="../assets/foto-are-heimekontor-urke.png" alt="Are Halland ved kjøkkenbordet på Urke">
+    <p class="kk-striper"><span>Alt er mogleg.</span><span>Kva er viktig?</span></p>
+    <span class="kk-merke">Tenk<br>først!</span>
+  </div></div>
+  <div class="mobil">
+    <div class="foto">
+      <img src="../assets/foto-are-heimekontor-urke.png" alt="">
+      <span class="kk-merke" aria-hidden="true">Tenk<br>først!</span>
+    </div>
+    <p class="kk-striper"><span>Alt er mogleg.</span><span>Kva er viktig?</span></p>
+    <p class="inn">På mobil bit stripene i nedre kant av fotoet.</p>
+    <a class="kk-btn" href="#">Book ein kaffiprat</a>
+  </div>
+</div>
+<div class="under">
+  <ul class="txt">
+    <li>Stripene er rette og kvite. Den andre er rykt inn. Dei dekkjer <strong>aldri</strong> ansikt, hender eller det han viser fram.</li>
+    <li>Klistremerket ligg på foto, 5–8 grader på skrå. På rein flate står formene rett.</li>
+    <li>Forma betyr det ho betyr i Kjernemodellen. Berre den blå sirkelen er fri.</li>
+    <li>Teksten på merket er minst 16 px på mobil.</li>
+    <li>Pila er stump og peikar på noko.</li>
+    <li>Bokstavane er Are sine eigne eller Work Sans.</li>
+  </ul>
+  <table>
+    <tr><th>Flate</th><th>Klistremerke</th></tr>
+    <tr><td>Tilbod og rapport</td><td>0</td></tr>
+    <tr><td>Undersider på nettstaden</td><td>0</td></tr>
+    <tr><td>Framside, lysark og karusell</td><td>1</td></tr>
+    <tr><td>Kurs og arrangement</td><td>opptil 3</td></tr>
+  </table>
+</div>
+</body></html>

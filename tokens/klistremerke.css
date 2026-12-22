@@ -1,0 +1,57 @@
+/* == Klistremerkene ==
+   Profilen for kjernekaren.no, tilbod og lysark (Are 22.12.2026: «Striper og ett merke»).
+   Reglane står i design.md §4 og §5, og eit døme i guidelines/klistremerke.html.
+   Fila gir formene, stripene, merket og fokus på vimpelknappen. Fargane kjem frå
+   .tema-kvit i flater.css. */
+
+:root {
+  /* Formene frå kjernearket. Spissen på vimpelen er fast (1.6em), ikkje prosent:
+     med prosent mistar ein lang knapp første bokstav. Pila er stump: spissen er
+     om lag ein åttedel av lengda. */
+  --form-vimpel: polygon(0 0, calc(100% - 1.6em) 0, 100% 50%, calc(100% - 1.6em) 100%, 0 100%, 1.6em 50%); /* Vegar vidare, og knappen */
+  --form-pil: polygon(0 0, 87.4% 0, 100% 50%, 87.4% 100%, 0 100%); /* Vegar inn */
+  --form-trekant: polygon(50% 0, 100% 100%, 0 100%); /* Målgruppe */
+}
+
+/* Tittel over foto: to kvite, rette striper, den andre rykt inn. Set skriftstorleiken på elementet.
+     <h1 class="kk-striper"><span>Alt er mogleg.</span><span>Kva er viktig?</span></h1>
+   Stripene dekkjer aldri ansikt, hender eller det han viser fram. */
+.kk-striper {
+  display: grid;
+  justify-items: start;
+  margin: 0;
+  font-weight: var(--vekt-ekstrafeit);
+  line-height: 1.16;
+  letter-spacing: -0.012em;
+}
+.kk-striper > span { background: var(--farge-kvit); color: var(--farge-svart); padding: 0.18em 0.45em; }
+.kk-striper > span + span { margin-left: 0.75em; }
+
+/* Klistremerke: eitt per flate, berre på foto, 5–8 grader på skrå. Den blå sirkelen er det
+   einaste merket som er fritt. --merke er diameteren, og 80 px er minstemålet, for då er teksten 16 px. */
+.kk-merke {
+  --merke: 150px;
+  display: grid;
+  place-content: center;
+  width: var(--merke);
+  height: var(--merke);
+  border-radius: var(--radius-sirkel);
+  background: var(--farge-blaa);
+  color: var(--farge-svart);
+  font-size: calc(var(--merke) * 0.2);
+  font-weight: var(--vekt-ekstrafeit);
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  text-align: center;
+  rotate: 7deg;
+}
+
+/* Vimpelen klipper bort ein fokusring, så knappen snur fargane i staden:
+   svart med kvit tekst, og kvit med svart tekst på rosa flate. */
+.tema-kvit :is(.kk-btn, .knapp):focus-visible { --knapp-flate: var(--farge-svart); --knapp-tekst: var(--farge-kvit); }
+.tema-kvit .tema-rosa :is(.kk-btn, .knapp):focus-visible { --knapp-flate: var(--farge-kvit); --knapp-tekst: var(--farge-svart); }
+
+/* Høgkontrast i Windows fjernar bakgrunnen: vis omriss i staden for form */
+@media (forced-colors: active) {
+  .tema-kvit :is(.kk-btn, .knapp) { --knapp-form: none; border: 2px solid !important; }
+}

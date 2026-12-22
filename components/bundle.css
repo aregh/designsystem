@@ -33,6 +33,29 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* Fokusmarkering: brandet er flatt og svart, så fokus må vere eksplisitt */
 :where(a, button, input, textarea, [tabindex]):focus-visible {
-  outline: 3px solid var(--farge-blaa);
+  outline: 3px solid var(--fokusring, var(--farge-blaa));
   outline-offset: 2px;
+}
+
+/* Klistremerkene (tema kvit, design.md §4 og §5). Same reglar som tokens/klistremerke.css. */
+[data-theme="kvit"] { --knapp-form: var(--form-vimpel); --knapp-luft: 0.9em 2.5em 0.9em 2.7em; }
+/* Vimpelen klipper bort ein fokusring, så knappen snur fargane i staden */
+[data-theme="kvit"] .kk-btn:focus-visible { --knapp-flate: var(--farge-svart); --knapp-tekst: var(--farge-kvit); }
+[data-theme="kvit"] [data-theme="rosa"] .kk-btn:focus-visible { --knapp-flate: var(--farge-kvit); --knapp-tekst: var(--farge-svart); }
+@media (forced-colors: active) {
+  [data-theme="kvit"] .kk-btn { --knapp-form: none; border: 2px solid !important; }
+}
+
+/* Tittel over foto: to kvite, rette striper, den andre rykt inn */
+.kk-striper { display: grid; justify-items: start; margin: 0; font-weight: var(--vekt-ekstrafeit); line-height: 1.16; letter-spacing: -0.012em; }
+.kk-striper > span { background: var(--farge-kvit); color: var(--farge-svart); padding: 0.18em 0.45em; }
+.kk-striper > span + span { margin-left: 0.75em; }
+
+/* Klistremerke: eitt per flate, berre på foto. --merke er diameteren, minst 80 px */
+.kk-merke {
+  --merke: 150px;
+  display: grid; place-content: center; width: var(--merke); height: var(--merke);
+  border-radius: var(--radius-sirkel); background: var(--farge-blaa); color: var(--farge-svart);
+  font-size: calc(var(--merke) * 0.2); font-weight: var(--vekt-ekstrafeit); line-height: 1.08; letter-spacing: -0.01em;
+  text-align: center; rotate: 7deg;
 }

@@ -49,7 +49,7 @@ img, svg, video { max-width: 100%; height: auto; display: block; }
 
 /* Fokusmarkering — brandet er flatt og svart, så fokus må vere eksplisitt */
 :where(a, button, input, [tabindex]):focus-visible {
-  outline: 3px solid var(--farge-blaa);
+  outline: 3px solid var(--fokusring, var(--farge-blaa));
   outline-offset: 2px;
 }
 

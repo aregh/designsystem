@@ -1,10 +1,14 @@
-<!-- @dsCard group="Handlingar" height=96 subtitle="Laks-knapp, versalvariant" -->
+<!-- @dsCard group="Handlingar" height=190 subtitle="Lilla vimpel i tema kvit, laks i dei andre" -->
 <div id="root" style="padding:24px"></div>
 <script>
 var NS = window.KjernekarenDesignsystem_8e6518, h = React.createElement;
 ReactDOM.createRoot(document.getElementById('root')).render(
-h('div', {style:{display:'flex',gap:24,flexWrap:'wrap',alignItems:'center'}},
-  h(NS.Button, {href:'#'}, 'Gå til påmelding'),
-  h(NS.Button, {caps:true, href:'#'}, 'Buy the book now'))
+h('div', null,
+  h('div', {'data-theme':'kvit',style:{display:'flex',gap:24,flexWrap:'wrap',alignItems:'center',background:'var(--flate-side)',padding:16,marginBottom:16}},
+    h(NS.Button, {href:'#'}, 'Gå til påmelding'),
+    h(NS.Button, {href:'#'}, 'Book ein kaffiprat')),
+  h('div', {style:{display:'flex',gap:24,flexWrap:'wrap',alignItems:'center',padding:'0 16px'}},
+    h(NS.Button, {href:'#'}, 'Gå til påmelding'),
+    h(NS.Button, {caps:true, href:'#'}, 'Buy the book now')))
 );
 </script>

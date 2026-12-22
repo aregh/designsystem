@@ -35,6 +35,7 @@
   --hentetekst-flate: var(--farge-groenn); /* utheva boks på foto/heroar */
   --felt-flate:      var(--farge-kvit);
   --strek:           var(--farge-svart);
+  --fokusring:       var(--farge-blaa);    /* svart i .tema-kvit */
   /* Brandet er flatt og heilsvart. Halvgjennomsiktig svart gir ulik farge på
      gul, grøn og rosa flate, så --strek-svak er no heilsvart som --strek.
      Behald aliaset for bakoverkompatibilitet, men bruk --strek i ny kode. */

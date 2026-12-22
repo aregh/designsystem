@@ -17,6 +17,11 @@ flate pastellflater, svart tekst, éi skrift, ingen skuggar, ingen runde hjørne
 
 Tonen er første person eintal — Are sjølv snakkar. Varm, direkte, uhøgtideleg, sjølvsikker.
 
+**Klistremerkene (Are 22.12.2026).** Ny kjernekaren.no, tilbod og lysark følgjer denne retninga:
+eit ekte foto av Are i arbeid, ein kort tittel på to kvite striper og høgst eitt klistremerke
+med ei form frå modellen. Temaet heiter `.tema-kvit`, og reglane står i §4 og §5. Sjølve
+Kjernemodellen er ikkje teikna om. Nettstadene som ligg ute, er uendra til dei blir lagde om.
+
 ## 2. Farge
 
 ### Kjernemodell-fargane (har meining)
@@ -33,13 +38,14 @@ Desse skal berre brukast der fargekodinga passar. Ikkje grønt når det handlar 
 forretningsmål.
 
 ### Flatetema — éin flatefarge per nettstad
-| Nettstad | Klasse | Flate | Hentetekst | Badge |
-|---|---|---|---|---|
-| kjernekaren.no | `.tema-groenn` | `#BCF17D` | grøn på foto / gul på flata | blå `#AEEBFB` |
-| thecoremodel.com | `.tema-gul` | `#FFE484` | grøn `#BCF17D` | blå `#AEEBFB` |
-| kontekstarkitektur.no | `.tema-blaa` | `#AEEBFB` | grøn `#BCF17D` | gul `#FFE484` |
-| bok-sider (alle) | `.tema-rosa` | `#FEC4B2` | grøn `#BCF17D` | blå `#AEEBFB` |
-| innhaldstunge sider | `.tema-gul-lys` | `#FEF2AE` | grøn `#BCF17D` | blå `#AEEBFB` |
+| Nettstad | Klasse | Flate | Hentetekst | Badge | Knapp |
+|---|---|---|---|---|---|
+| ny kjernekaren.no, tilbod og lysark | `.tema-kvit` | `#FFFFFF` | kvite striper på foto (§4) / gul på flata | blå `#AEEBFB` | lilla vimpel `#E6B0F9` |
+| dagens kjernekaren.no, til den nye er publisert | `.tema-groenn` | `#BCF17D` | grøn på foto / gul på flata | blå `#AEEBFB` | laks `#FD9F78` |
+| thecoremodel.com | `.tema-gul` | `#FFE484` | grøn `#BCF17D` | blå `#AEEBFB` | laks `#FD9F78` |
+| kontekstarkitektur.no | `.tema-blaa` | `#AEEBFB` | grøn `#BCF17D` | gul `#FFE484` | laks `#FD9F78` |
+| bok-sider (alle) | `.tema-rosa` | `#FEC4B2` | grøn `#BCF17D` | blå `#AEEBFB` | svart, kvit tekst |
+| innhaldstunge sider | `.tema-gul-lys` | `#FEF2AE` | grøn `#BCF17D` | blå `#AEEBFB` | laks `#FD9F78` |
 
 **Prinsipp:** når ein kjernemodell-farge er brukt som heil sideflate, er element-tydinga
 suspendert for den flata. Fargekodinga gjeld då berre inne i sjølve modell-grafikken.
@@ -47,15 +53,17 @@ suspendert for den flata. Fargekodinga gjeld då berre inne i sjølve modell-gra
 **Reglar:**
 - Badgen har aldri same farge som flata.
 - Hentetekst-boksen ligg normalt oppå eit foto og kan då ha same farge som flata (han har
-  kontrast mot biletet) — på kjernekaren.no er han grøn, som i dag. Ligg boksen derimot
+  kontrast mot biletet). På dagens kjernekaren.no er han grøn. Ligg boksen derimot
   direkte på sideflata, må han skifte: gul `#FFE484` på grøn flate.
-- Maks to flatefargar per side.
-- Knappen er alltid laks `#FD9F78` med svart tekst — unntatt på rosa flate, der han er svart
-  med kvit tekst.
+- I `.tema-kvit` står tittelen på kvite striper i staden for i ein boks. Den gule boksen er
+  spart til kjernen: éin per dokument eller side.
+- Maks to flatefargar per side. I `.tema-kvit` er det kvitt og lys gul `#FEF2AE`.
+- Knappen er lilla vimpel `#E6B0F9` i `.tema-kvit` (Are 22.12.2026) og laks `#FD9F78` i dei
+  andre temaa, alltid med svart tekst. På rosa flate er han svart med kvit tekst.
 - Grå `#EAEAEA` er ikkje ein brandfarge. Berre nøytrale plassholdarar og disabla felt.
 - Stjernefargen `#E8A33D` er sampla frå kursrangeringane og finst berre der.
-- Tekst er svart. Kvit tekst er berre lovleg på svart flate. Unntak: tittelen på Urke-biletet i
-  talarpresentasjonen (§8).
+- Tekst er svart. Kvit tekst er berre lovleg på svart flate. Unntak: avsendar og dato rett på
+  Urke-biletet på tittelsliden (§8).
 
 ## 3. Typografi
 
@@ -82,13 +90,15 @@ Setnings-casing overalt. Versalar berre i eyebrow-etikettar.
 
 ## 4. Form og element
 
-- Skarpe hjørne. Radius 0. **Einaste unntak:** sirkel-badge, karusell-prikkar og boblene i
-  talarpresentasjonen (§8).
+- Skarpe hjørne. Radius 0. **Einaste unntak:** sirkel-badge, klistremerke, karusell-prikkar og
+  boblene i talarpresentasjonen (§8).
 - Ingen skuggar, ingen gradientar, ingen omriss-knappar.
 - Foto alltid firkanta, aldri runda, aldri beskore til fast høgd i flyt.
 - Delelinjer: tynn heilsvart strek. Ingen halvgjennomsiktig svart — det gir ulik farge på
   kvar flate.
-- Sirkel-badge er signaturelementet: farga sirkel, feit svart tekst, brukt til dato/USP.
+- Sirkel-badge er signaturelementet: farga sirkel, feit svart tekst, brukt til dato/USP. Han
+  står rett, på ei flate, og det er høgst éin per flate. Ligg sirkelen på skrå på eit foto,
+  er han eit klistremerke (under).
 - Ikonografi: ingen ikonbibliotek. Unicode (`∨` `+` `★` `"`) og tekst-smiley `:-)`.
   **Aldri emoji.**
 - Ingen animasjon.
@@ -97,15 +107,48 @@ Setnings-casing overalt. Versalar berre i eyebrow-etikettar.
   kopiar av dei i brandfargar — det blir feil på to måtar samtidig. Gi dei `title`,
   `loading="lazy"` og luft rundt.
 
+### Striper og klistremerke
+
+Avgjort av Are 22.12.2026. Gjeld `.tema-kvit`. Klassane ligg i `tokens/klistremerke.css`, og
+`guidelines/klistremerke.html` viser eit døme på PC og mobil.
+
+1. **Tittelen på eit foto står på to kvite striper** (`.kk-striper`): rette, svart tekst i vekt
+   800, den andre rykt inn. Dei dekkjer aldri ansikt, hender eller det Are viser fram. Har
+   fotoet ikkje ledig plass, bit første linja i nedre venstre hjørne, og resten står under.
+2. **Høgst eitt klistremerke per flate** (`.kk-merke`). Unntaka står i tabellen under.
+3. **Klistremerket ligg på foto**, 5–8 grader på skrå. På rein flate står formene rett.
+4. **Forma betyr det ho betyr i Kjernemodellen** (§2). Berre den blå sirkelen er fri, til
+   dømes til «Tenk først!».
+5. **Teksten på merket er minst 16px på mobil.** Då må sirkelen vere minst 80px.
+6. **Pila er stump og peikar på noko** (`--form-pil`, spissen er om lag 1/8 av lengda).
+7. **Bokstavane er Are sine eigne eller Work Sans.** Inga anna handskrift.
+8. **Fotoet er ekte og skarpt.**
+
+| Flate | Klistremerke |
+|---|---|
+| Tilbod og rapport | 0 |
+| Undersider på nettstaden | 0 |
+| Framside, lysark og karusell | 1 |
+| Kurs og arrangement | opptil 3 |
+
+Måla (grader, innrykk, storleik), nullen for undersider og lys gul som flate nummer to er
+framlegg frå Claude og kan justerast.
+
 ## 5. Handlingshierarki
 
 | Nivå | Uttrykk | Bruk |
 |---|---|---|
-| 1 | Laks-knapp, svart tekst, vekt 800, skarpe hjørne | Hovudhandling. **Maks éin per sideseksjon.** |
+| 1 | Lilla vimpel i `.tema-kvit`, laks-knapp med skarpe hjørne i dei andre temaa. Svart tekst, vekt 800 | Hovudhandling. **Maks éin per sideseksjon.** |
 | 2 | Svart understreka tekstlenke, vekt 800, brødtekst-storleik | Kort, oversikter, eksterne kjøpslenker |
 | 3 | Svart understreka inline-lenke, vekt 400 | I løpande tekst |
 
-Ingen sekundærknapp, ingen ghost-knapp, ingen ikon i knappar. Trykkflate minst 48px.
+Ingen sekundærknapp, ingen ghost-knapp, ingen ikon eller pilteikn i knappar. Trykkflate minst 48px.
+
+**Vimpelknappen (Are 22.12.2026).** Lilla er «Vegar vidare» i Kjernemodellen, så knappen er ein
+lilla vimpel. Same form og same ord for same handling overalt, til dømes «Book ein kaffiprat».
+Spissen er fast (1,6em, `--form-vimpel`), så teksten ikkje blir kutta på lange knappar. Bruk
+komponenten `Button`, eller `--knapp-flate`, `--knapp-tekst`, `--knapp-form` og `--knapp-luft`
+frå temaet. Då skiftar knappen utsjånad med temaet, utan eigne fargar i koden.
 
 Lenker er alltid svarte med underline — også i footer. Hover: tjukkare underline.
 
@@ -125,7 +168,9 @@ Lenker er alltid svarte med underline — også i footer. Hover: tjukkare underl
 - Nav-lenker er heilsvarte. Aktiv side: vekt 800 + underline + `aria-current="page"`.
   **Aldri `opacity`** — det bryt kontrastkravet.
 - Ekte `<a>` / `<button>`, aldri `<span>` med klikk.
-- `:focus-visible`: 3px blå outline med 2px offset. Skal ikkje overstyrast.
+- `:focus-visible`: 3px outline med 2px offset i `--fokusring`, blå i dei fleste temaa og svart
+  i `.tema-kvit`. Skal ikkje overstyrast. Vimpelknappen er unntaket: forma klipper bort ringen,
+  så han snur til svart med kvit tekst (`tokens/klistremerke.css`).
 - Kontrast ≥ 4,5:1 (≥ 3:1 for tittelstorleik).
 - Éin `<h1>` per side. `<main>`, `<nav aria-label>`, `<time datetime>`.
 
@@ -139,9 +184,11 @@ Lenker er alltid svarte med underline — også i footer. Hover: tjukkare underl
   (16×3px) i staden for kvadrat, og teksten går frå 32px til 26px. Aldri meir enn to nivå
   på ein slide — treng du tre, er det to slides.
 - Titlar 52–110px vekt 800, punkttekst 32px vekt 400, underpunkt 26px. Aldri under 24px.
-- Bilete-malar: heildekkande foto med svart tekstplate, delt flate (foto/tekst),
+- **Høgst eitt klistremerke per slide** (§4). Ei boble på eit skjermbilete tel som merket på
+  den sliden.
+- Bilete-malar: heildekkande foto med tittel på to kvite striper, delt flate (foto/tekst),
   tredelt bilderad. Alle bilete er utbyttbare — dra eit nytt foto rett inn i plassen.
-- **Første slide i alle presentasjonar har Urke-biletet** (`assets/urke-fra-saksa.jpg`, Hjørundfjorden sett frå Saksa): heildekkande, med tittelen på svart tekstplate nedst til venstre (`.slide.forside` i `slides/rapport.css`, `slides/tittel-bilete.html`). I talarpresentasjonen står tittelen kvit rett på biletet (`slides/tale-tittel.html`).
+- **Første slide i alle presentasjonar har Urke-biletet** (`assets/urke-fra-saksa.jpg`, Hjørundfjorden sett frå Saksa): heildekkande, med tittelen på to kvite striper og avsendar og dato i kvitt under (`slides/tittel-bilete.html`, `slides/tale-tittel.html`, `.slide.forside` i `slides/rapport.css`). To korte linjer, 20–24 teikn kvar.
 - Malar: `slides/tittel.html`, `tittel-bilete.html`, `seksjon.html`, `punktliste.html`,
   `nokkeltall.html`, `bio.html`, `utfordring.html`, `venn.html`,
   `bilete-heildekkande.html`, `bilete-delt.html`, `bilete-tredelt.html`.
@@ -175,7 +222,7 @@ forklarer ikkje: éin tanke per slide, 20–30 slidar til 15 minutt. Felles stil
 
 | Slidetype | Fil | Flate |
 |---|---|---|
-| Tittel | `slides/tale-tittel.html` | Urke-biletet heildekkande, gul (`--farge-gul`) under |
+| Tittel | `slides/tale-tittel.html` | Urke-biletet heildekkande, tittel på to kvite striper |
 | Om meg | `slides/tale-om-meg.html` | Kvit |
 | Opningsspørsmål | `slides/tale-opning.html` | Skjermbilete med boble |
 | Bodskap, overgang, «#1 …», spørsmål | `slides/tale-bodskap.html` | Lys grøn (`--bakgrunn-groenn-lys` `#E7FADA`) |
@@ -185,7 +232,7 @@ forklarer ikkje: éin tanke per slide, 20–30 slidar til 15 minutt. Felles stil
 | Kjernemodellen | `slides/tale-kjernemodellen.html` | Kvit, modellfargane berre i figurane |
 | Avslutning | `slides/tale-avslutning.html` | Blå |
 
-Storleikar på 1280×720: tittel 103px, bodskap og sitat 64px, slidetittel 45px, liste 36px
+Storleikar på 1280×720: tittel 85px, bodskap og sitat 64px, slidetittel 45px, liste 36px
 med linjehøgd 1,8, boble 274px med tekst 25px.
 
 **Unntak frå resten av systemet** (berre i talarpresentasjonen):
@@ -193,7 +240,7 @@ med linjehøgd 1,8, boble 274px med tekst 25px.
   flatefargar per slide gjeld framleis.
 - **Runde bobler** på skjermbilete. Same unntak som sirkel-badgen: blå fyll, tynn lys grøn
   kant, tekst 25px vekt 400, midtstilt.
-- **Kvit tekst direkte på Urke-biletet** på tittelsliden, utan svart tekstplate.
+- **Avsendar og dato i kvitt direkte på Urke-biletet** på tittelsliden. Tittelen står på striper.
 - **Lys grøn `#E7FADA`** er ein eigen presentasjonsflate, ikkje ein kjernemodell-farge.
 
 Resten gjeld som før: radius 0 utanom boblene, ingen skuggar, gradientar eller animasjon,
@@ -236,10 +283,11 @@ Sjå `templates/langlesing/README.md`.
 | `styles.css` | éi importlenke — hentar alle tokens |
 | `tokens/colors.css` | palett + semantiske alias |
 | `tokens/flater.css` | flatetema per nettstad |
+| `tokens/klistremerke.css` | striper, klistremerke, formene til vimpel, pil og trekant, og fokus på vimpelknappen |
 | `tokens/typography.css` | skrift, flytande skala, vekter |
 | `tokens/spacing.css` | rom-skala, breidder |
 | `tokens/responsiv.css` | brekkpunkt, reset, fokus, hjelpeklassar |
-| `guidelines/*.html` | spesimenkort (farge, type, former, flatetema, handlingshierarki, responsiv, sidemalar) |
+| `guidelines/*.html` | spesimenkort (farge, type, former, flatetema, handlingshierarki, striper og klistremerke, responsiv, sidemalar) |
 | `components/core/` | Button, TextLink, CircleBadge, StarRating, Accordion, Quote, TestimonialCard, TextField, NewsletterForm, KursKort, BloggKort, Paginering, Innhaldsliste |
 | `components/navigation/` | SiteHeader, SiteFooter |
 | `slides/` | presentasjonsmalar |
@@ -252,8 +300,11 @@ Kjelde for referansekatalogen: https://drive.google.com/drive/folders/1Ip7OOytKB
 
 ## 11. Opne spørsmål
 
-- Skal kontekstarkitektur.no faktisk inn i systemet, eller ha eige uttrykk? (Blå variant
-  finst som forslag. Konsekvens: sirkel-badgen må bli gul der, så det blå signaturelementet
-  forsvinn frå den nettstaden.)
+- kontekstarkitektur.no får same tema som kjernekaren.no (`.tema-kvit`) når nettstaden blir
+  lagd om. Den blå varianten blir ståande til då.
+- Skal kjernemodellen.no og thecoremodel.com òg få den lilla vimpelen? Dei har laks-knapp no.
+- Skal fokusringen vere svart i alle temaa? Den blå har 1,0–1,3:1 mot dei lyse flatene, og
+  kravet er 3:1. I `.tema-kvit` er han alt svart.
+- Meir farge i rapportane er under arbeid. Rapportmalen er ikkje endra enno.
 - Skal `/kurs-og-foredrag` migrerast bort frå Wix som del av oppdraget?
 - Skal kjernemodellen.no og kjernekaren.no dele flatefarge, eller skiljast?

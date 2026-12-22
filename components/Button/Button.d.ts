@@ -1,5 +1,5 @@
 /**
- * Flat laksefarga knapp med skarpe hjørne — einaste knappestilen i brandet.
+ * Einaste knappestilen i brandet. Lilla vimpel i tema kvit, laksefarga rektangel i dei andre temaa.
  */
 export interface ButtonProps {
   children: React.ReactNode;
