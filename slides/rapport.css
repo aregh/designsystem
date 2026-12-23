@@ -5,8 +5,8 @@
    styles.css). Ingen hex-verdiar her: byter vi seinare kjelde til tokens.json,
    følgjer slidane med utan endring.
 
-   Flatetema: legg data-theme="groenn|gul|blaa|rosa" (tokens.css) og
-   class="tema-groenn|…" (tokens/flater.css) på .slide. Utan tema: lys gul.
+   Flatetema: legg data-theme="kvit|groenn|gul|blaa|rosa" (tokens.css) og
+   class="tema-kvit|…" (tokens/flater.css) på .slide. Utan tema: lys gul.
 
    Reglar (design.md §8): 1280×720, radius 0, ingen skuggar, gradientar eller
    animasjon, svart tekst, vekt 400/800 (600 berre versal-etikettar), maks to
@@ -87,7 +87,8 @@
   display: inline-flex;
   align-items: center;
   min-height: var(--trykkflate-min);
-  padding: 14px 32px;
+  padding: var(--knapp-luft, 14px 32px);
+  clip-path: var(--knapp-form, none);
   background: var(--knapp-flate);
   color: var(--knapp-tekst);
   font-size: var(--slide-tekst-under);
@@ -118,18 +119,9 @@
 }
 
 /* Forside: første slide i alle presentasjonar har Urke-biletet (assets/urke-fra-saksa.jpg)
-   heildekkande, med tittelen på ei svart tekstplate nedst til venstre.
-   Kvit tekst er lov her fordi plata er svart (design.md §2). */
+   heildekkande. Tittelen står på to kvite striper (.kk-striper, design.md §4), med avsendar
+   og dato i kvitt under. Set tittelen kort: om lag 24 teikn per stripe. */
 .slide.forside { padding: 0; }
 .slide .forside-bilete { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 55%; display: block; }
-.slide .tekstplate {
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  max-width: 900px;
-  padding: 44px 56px;
-  background: var(--farge-svart);
-  color: var(--tekst-invers);
-}
-.slide .tekstplate .etikett, .slide .tekstplate .tittel, .slide .tekstplate .tekst { color: var(--tekst-invers); }
-.slide .tekstplate .tittel { margin-bottom: var(--rom-4); }
+.slide.forside .kk-striper { position: absolute; left: 98px; top: 200px; font-size: 72px; }
+.slide.forside .avsendar { position: absolute; left: 130px; top: 470px; margin: 0; color: var(--tekst-invers); font-size: var(--slide-tekst); font-weight: var(--vekt-ekstrafeit); }

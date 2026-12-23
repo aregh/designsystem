@@ -2,6 +2,7 @@ export function Button({ children, href, caps = false, onClick, style }) {
   const Tag = href ? 'a' : 'button';
   return (
     <Tag
+      className="kk-btn"
       href={href}
       onClick={onClick}
       style={{
@@ -16,7 +17,8 @@ export function Button({ children, href, caps = false, onClick, style }) {
         textDecoration: 'none',
         border: 'none',
         borderRadius: 'var(--radius-null)',
-        padding: '12px 24px',
+        padding: 'var(--knapp-luft, 12px 24px)',
+        clipPath: 'var(--knapp-form, none)',
         cursor: 'pointer',
         lineHeight: 1.3,
         ...style,

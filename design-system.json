@@ -50,8 +50,8 @@
   "title": "Kjernekaren Designsystem",
   "lastChange": {
     "by": "Are",
-    "at": "2026-10-27T09:10:00Z",
-    "via": "Claude (Designsystem kjernekaren-prosjektet)",
-    "note": "Talarpresentasjon i Are sin stil: slides/tale.css, ni slidetypar (slides/tale-*.html), mal templates/tale/, token bakgrunn-groenn-lys, design.md §8"
+    "at": "2026-12-22T19:30:00Z",
+    "via": "Claude (@Kjernekaren-prosjektet)",
+    "note": "Klistremerkene: tema kvit, tokens/klistremerke.css (striper, klistremerke, vimpel), lilla vimpelknapp, tittelslidar på to kvite striper, design.md §1–§8"
   }
 }

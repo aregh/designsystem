@@ -79,7 +79,7 @@
 /* Nivå 1-knapp — maks éin per seksjon */
 .rapport .knapp {
   display: inline-flex; align-items: center; min-height: var(--trykkflate-min);
-  padding: 12px 28px; border: 0; border-radius: var(--radius-null);
+  padding: var(--knapp-luft, 12px 28px); clip-path: var(--knapp-form, none); border: 0; border-radius: var(--radius-null);
   background: var(--knapp-flate); color: var(--knapp-tekst);
   font: inherit; font-weight: var(--vekt-ekstrafeit); text-decoration: none; cursor: pointer;
 }

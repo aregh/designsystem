@@ -2,8 +2,8 @@
 
    Éin tanke per slide, bodskapen åleine, bevis som ekte skjermbilete med rund boble.
    Storleikane er tekne frå Are sin referansepresentasjon (Google Slides, 720 × 405 pt)
-   og gonga med 1280/720: 58 pt = 103px, 36 pt = 64px, 25 pt = 45px, 24 pt = 43px,
-   20 pt = 36px, 14 pt = 25px.
+   og gonga med 1280/720: 58 pt = 103px (lang tittel), 48 pt = 85px (tittel på striper),
+   36 pt = 64px, 25 pt = 45px, 24 pt = 43px, 20 pt = 36px, 14 pt = 25px.
 
    Fila les berre CSS-variablar frå tokens. Kvar slidetype har si faste flate:
    .tale-tittel     gul (--farge-gul) bak Urke-biletet
@@ -12,12 +12,14 @@
    .tale-slutt      blå (--farge-blaa): avslutning
 
    Unntak frå resten av systemet, avgjort av Are 27.10.2026: runde bobler (som
-   sirkel-badgen), kvit tekst direkte på Urke-biletet, og fire ulike flater i same
-   presentasjon (men aldri meir enn to på éin slide). Elles gjeld reglane: radius 0,
-   ingen skuggar, gradientar eller animasjon, svart tekst, vekt 400/800. */
+   sirkel-badgen) og fire ulike flater i same presentasjon (men aldri meir enn to på
+   éin slide). Ein kort tittel står på to kvite striper (Are 22.12.2026). Ein lang tittel
+   står kvit rett på Urke-biletet (Are 1.12.2026), og det gjer avsendaren òg. Elles gjeld
+   reglane: radius 0, ingen skuggar, gradientar eller animasjon, svart tekst, vekt 400/800. */
 
 .tale {
-  --tale-tittel-stor: 103px;
+  --tale-tittel-stor: 85px;
+  --tale-tittel-lang: 103px;
   --tale-bodskap: 64px;
   --tale-tittel: 45px;
   --tale-dato: 43px;
@@ -47,18 +49,23 @@
 .tale-bodskap { background: var(--bakgrunn-groenn-lys); }
 .tale-slutt   { background: var(--farge-blaa); }
 
-/* 1 Tittel: Urke-biletet heildekkande, kvit tittel rett på biletet */
+/* 1 Tittel: Urke-biletet heildekkande, tittel på to kvite striper (.kk-striper i
+   tokens/klistremerke.css). Om lag 20 teikn per stripe. */
 .tale-tittel .bilete { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
-.tale-tittel h1 {
-  position: absolute; left: 149px; top: 132px; width: 1000px;
-  color: var(--tekst-invers);
-  font-size: var(--tale-tittel-stor); font-weight: var(--vekt-ekstrafeit); line-height: 1.2;
-}
+.tale-tittel .kk-striper { position: absolute; left: 98px; top: 200px; font-size: var(--tale-tittel-stor); }
 .tale-tittel .kunde {
-  position: absolute; left: 149px; top: 520px;
+  position: absolute; left: 136px; top: 494px;
   color: var(--tekst-invers);
   font-size: var(--tale-dato); font-weight: var(--vekt-ekstrafeit); line-height: 1.2;
 }
+
+/* 1b Lang tittel: når teksten ikkje får plass på to striper, står han kvit rett på biletet */
+.tale-tittel.lang h1 {
+  position: absolute; left: 149px; top: 132px; width: 1000px;
+  color: var(--tekst-invers);
+  font-size: var(--tale-tittel-lang); font-weight: var(--vekt-ekstrafeit); line-height: 1.2;
+}
+.tale-tittel.lang .kunde { left: 149px; top: 520px; }
 
 /* 2 og 7: tittel øvst til venstre, liste under */
 .tale .tittel {

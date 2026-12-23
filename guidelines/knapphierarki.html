@@ -1,19 +1,22 @@
-<!-- @dsCard group="Komponentar" viewport="760x400" name="Handlingshierarki" subtitle="Tre nivå, éin knapp" -->
+<!-- @dsCard group="Komponentar" viewport="760x970" name="Handlingshierarki" subtitle="Tre nivå, éin knapp" -->
 <!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
 <style>
-body{margin:0;padding:26px;background:#FFE484;font-family:'Work Sans',sans-serif;color:#000}
+body{margin:0;padding:26px;background:#FFF;font-family:'Work Sans',sans-serif;color:#000}
 h2{font-size:19px;font-weight:800;margin:0 0 20px}
 .n{display:flex;flex-direction:column;gap:8px;padding:18px 0;border-top:1px solid #000}
 .lab{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
 .txt{font-size:14px;line-height:1.6;max-width:46ch}
 a{color:#000}
-</style></head><body>
+.knapp{align-self:flex-start;min-height:48px;display:inline-flex;align-items:center;background:var(--knapp-flate);color:var(--knapp-tekst);clip-path:var(--knapp-form,none);padding:var(--knapp-luft,12px 28px);font-size:19px;font-weight:800;line-height:1.2;text-decoration:none}
+.par{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
+</style></head><body class="tema-kvit">
 <h2>Handlingshierarki</h2>
 
 <div class="n">
   <span class="lab">Niv&aring; 1 &middot; hovudhandling</span>
-  <span style="background:#FD9F78;padding:12px 28px;font-size:19px;font-weight:800;align-self:flex-start;min-height:48px;display:inline-flex;align-items:center">G&aring; til p&aring;melding</span>
-  <p class="txt">Laks-knapp, svart tekst, vekt 800, skarpe hj&oslash;rne. <strong>Maks &eacute;in per sideseksjon</strong> &mdash; p&aring; ei kursside den same knappen &oslash;vst og nedst, ikkje fleire ulike.</p>
+  <a class="knapp" href="#">Book ein kaffiprat</a>
+  <p class="txt">Lilla vimpel, svart tekst, vekt 800. Lilla er &laquo;Vegar vidare&raquo; i Kjernemodellen. <strong>Maks &eacute;in per sideseksjon</strong> &mdash; p&aring; ei kursside den same knappen &oslash;vst og nedst, ikkje fleire ulike. Same form og same ord for same handling overalt. Spissen er fast (1,6em), s&aring; teksten ikkje blir kutta. Ved tastaturfokus snur han til svart med kvit tekst.</p>
+  <div class="par"><span class="knapp" style="background:#FD9F78;clip-path:none;padding:12px 28px">Laks</span><span class="txt">Nettstadene som ikkje er lagde om: laks rektangel med same regel.</span></div>
 </div>
 
 <div class="n">
@@ -28,5 +31,5 @@ a{color:#000}
   <p class="txt">Svart understreka tekstlenke i vekt 400, i l&oslash;pande tekst. Hover: tjukkare underline.</p>
 </div>
 
-<div class="n"><p class="txt">Ingen ghost-knappar, ingen omriss-knappar, ingen ikon i knappar, ingen piler. Trykkflate alltid minst 48px h&oslash;g.</p></div>
+<div class="n"><p class="txt">Ingen ghost-knappar, ingen omriss-knappar, ingen ikon eller pilteikn i knappar. Trykkflate alltid minst 48px h&oslash;g.</p></div>
 </body></html>

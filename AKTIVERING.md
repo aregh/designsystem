@@ -34,7 +34,9 @@ Skrive til Are. Fem minutt, alt skjer i nettlesaren på claude.ai/design.
 
 5. **Verifiser:** opne eit nytt, tomt prosjekt i Claude Design. Systemet skal vere valt
    automatisk, og eit enkelt oppdrag som «lag ein hero for kjernekaren.no» skal kome ut
-   på grøn flate `#BCF17D`, med Work Sans 800, laksefarga knapp og radius 0.
+   på kvit flate, med eit foto, tittelen på to kvite striper i Work Sans 800, høgst eitt
+   klistremerke og lilla vimpel `#E6B0F9` som knapp. Kjem det ut på grøn flate med
+   laksefarga knapp, er endringane frå 22.12.2026 ikkje synka inn enno.
 
 6. **Om du vil kople GitHub-repoet i tillegg** (for at appen skal hente oppdateringar
    sjølv): gi Claude-appen tilgang til `aregh/designsystem` under koplingar, og vel
